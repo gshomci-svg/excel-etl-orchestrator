@@ -1,0 +1,34 @@
+# ===== Dados: NUNCA versionar =====
+.temp/
+.aux/
+.backup/
+Brasil/
+Argentina/
+Chile/
+Colombia/
+Equador/
+Mexico/
+Panama/
+Paraguai/
+Peru/
+Uruguai/
+**/1.Normalização/
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.html
+*.pdf
+!docs/exemplo_relatorio.pdf
+exemplos/dados_demo/
+
+# ===== Ambiente / lixo =====
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+Thumbs.db
+desktop.ini
